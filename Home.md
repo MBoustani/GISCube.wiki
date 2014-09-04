@@ -1,0 +1,7 @@
+Welcome to the GISCube wiki!
+
+
+Requirements:
+* [GDAL](http://www.gdal.org/)
+* [Django](https://www.djangoproject.com/)
+* [Django-Dajaxice](http://www.dajaxproject.com/)
