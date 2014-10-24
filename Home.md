@@ -10,6 +10,7 @@ Requirements:
 
 How to run:
 1. `mkdir <project folder>`
+
 2. `git clone https://github.com/MBoustani/GISCube.git <project folder>`
 3. `cd <project folder>`
 4. `python manage.py runserver`
