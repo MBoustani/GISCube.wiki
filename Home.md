@@ -17,3 +17,5 @@ How to run:
 3. `cd <project folder>`
 
 4. `python manage.py runserver`
+
+5. by default runs on "http://127.0.0.1:8000/"
