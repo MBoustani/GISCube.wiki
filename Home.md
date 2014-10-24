@@ -9,5 +9,7 @@ Requirements:
 * [netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
 
 How to run:
-
-`python manage.py runserver`
+1. `mkdir <project folder>`
+2. `git clone https://github.com/MBoustani/GISCube.git <project folder>`
+3. `cd <project folder>`
+4. `python manage.py runserver`
