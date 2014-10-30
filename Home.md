@@ -9,14 +9,12 @@
 * [netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
 
 
-##How to run:
+##Steps to use GISCube:
 
-1. `mkdir <project folder>`
+1. [install git](http://git-scm.com/downloads)
 
-2. `git clone https://github.com/MBoustani/GISCube.git <project folder>`
+2. `mkdir <project folder>`
 
-3. `cd <project folder>`
-
-4. `python manage.py runserver`
-
-5. by default runs on "http://127.0.0.1:8000/"
+3. `git clone https://github.com/MBoustani/GISCube.git <project folder>`
+`cd <project folder>`
+`python manage.py runserver`
