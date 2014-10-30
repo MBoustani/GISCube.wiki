@@ -17,6 +17,7 @@
 * [install GDAL](http://www.gdal.org/)
 * [install Django](https://docs.djangoproject.com/en/dev/topics/install/)
 * install django-dajaxice `pip install django_dajax`
+* [install netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
 * `mkdir <project folder>`
 * `git clone https://github.com/MBoustani/GISCube.git <project folder>`
 * `cd <project folder>`
