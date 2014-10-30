@@ -11,10 +11,16 @@
 
 ##Steps to use GISCube:
 
-1. [install git](http://git-scm.com/downloads)
+[install git](http://git-scm.com/downloads)
+install pip or easy_install
+[install numpy](http://docs.scipy.org/doc/numpy/user/install.html)
+[install Django](https://docs.djangoproject.com/en/dev/topics/install/)
+install django-dajaxice `pip install django_dajax`
 
-2. `mkdir <project folder>`
 
-3. `git clone https://github.com/MBoustani/GISCube.git <project folder>`
+`mkdir <project folder>`
+
+`git clone https://github.com/MBoustani/GISCube.git <project folder>`
+
 `cd <project folder>`
 `python manage.py runserver`
