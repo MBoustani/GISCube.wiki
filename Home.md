@@ -14,6 +14,7 @@
 * [install git](http://git-scm.com/downloads)
 * install pip or easy_install
 * [install numpy](http://docs.scipy.org/doc/numpy/user/install.html)
+* [install GDAL](http://www.gdal.org/)
 * [install Django](https://docs.djangoproject.com/en/dev/topics/install/)
 * install django-dajaxice `pip install django_dajax`
 * `mkdir <project folder>`
