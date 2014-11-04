@@ -18,6 +18,7 @@
 * [install Django 1.6.8](https://docs.djangoproject.com/en/dev/topics/install/)
 * install django-dajaxice `pip install django_dajax`
 * replace "simplejson" to "json" in view.py for "dajaxice"
+* install hdf5
 * [install netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
 * `mkdir <project folder>`
 * `git clone https://github.com/MBoustani/GISCube.git <project folder>`
