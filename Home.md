@@ -15,7 +15,7 @@
 * install pip or easy_install
 * [install numpy](http://docs.scipy.org/doc/numpy/user/install.html)
 * [install GDAL](http://www.gdal.org/) with netCDF integration
-* [install Django 1.6.8](https://docs.djangoproject.com/en/dev/topics/install/)
+* install Django 1.6.8 `sudo pip install django==1.6.8`
 * install django-dajaxice `pip install django_dajax`
 * replace "simplejson" to "json" in view.py for "dajaxice"
 * install hdf5
