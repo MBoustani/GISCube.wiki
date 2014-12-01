@@ -24,3 +24,4 @@
 * `git clone https://github.com/MBoustani/GISCube.git <project folder>`
 * `cd <project folder>`
 * `python manage.py runserver`
+* open `localhost:8000` at browser
