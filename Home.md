@@ -16,7 +16,7 @@
 * [install numpy](http://docs.scipy.org/doc/numpy/user/install.html)
 * [install GDAL](http://www.gdal.org/) with netCDF integration
 * install Django 1.7
-* install django-dajaxice `pip install django_dajax`
+* install django-dajaxice
 * replace "simplejson" to "json" in view.py for "dajaxice"
 * install hdf5
 * [install netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
