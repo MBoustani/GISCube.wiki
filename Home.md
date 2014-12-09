@@ -1,7 +1,7 @@
 #Welcome to the GISCube wiki!
 
 
-##Easy installation (vagrant)
+#Easy installation (vagrant)
 
 1- [Install Vagrant](https://docs.vagrantup.com/v2/installation/)
 
