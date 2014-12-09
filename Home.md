@@ -38,11 +38,10 @@
 * [install GDAL](http://www.gdal.org/) with netCDF integration
 * install Django 1.7
 * install django-dajaxice
-* replace "simplejson" to "json" in view.py for "dajaxice"
 * install hdf5
 * [install netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
 * `mkdir <project folder>`
 * `git clone https://github.com/MBoustani/GISCube.git <project folder>`
 * `cd <project folder>`
 * `python manage.py runserver`
-* open `localhost:8000` at browser
+* open [localhost:8000](localhost:8000) at browser
