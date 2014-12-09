@@ -1,6 +1,10 @@
 #Welcome to the GISCube wiki!
 
 
+##Easy installation (vagrant)
+
+1- Download [vagrant.zip](https://github.com/MBoustani/GISCube/blob/master/vagrant.zip)
+
 ##Requirements:
 * [Numpy](http://www.numpy.org/)
 * [GDAL](http://www.gdal.org/)
