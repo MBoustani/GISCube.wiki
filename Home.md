@@ -3,7 +3,16 @@
 
 ##Easy installation (vagrant)
 
-1- Download [vagrant.zip](https://github.com/MBoustani/GISCube/raw/master/vagrant.zip)
+1- [Install Vagrant](https://docs.vagrantup.com/v2/installation/)
+2- Download [vagrant.zip](https://github.com/MBoustani/GISCube/raw/master/vagrant.zip)
+3- Unzip vagrant.zip
+4- `cd vagrant`
+5- `vagrant init`
+6- `vagrant up`
+7- `vagrant ssh`
+8- `git clone https://github.com/MBoustani/GISCube.git GISCube`
+9- `python GISCube/manage.py runserver 0.0.0.0:5050`
+10- open [localhost:5050](localhost:5050) in browser and enjoy.
 
 ##Requirements:
 * [Numpy](http://www.numpy.org/)
