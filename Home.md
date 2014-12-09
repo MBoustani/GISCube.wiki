@@ -13,10 +13,14 @@
 
 5- `vagrant init`
 
-6- `vagrant up` 
+6- `vagrant up`
+
 7- `vagrant ssh`
+
 8- `git clone https://github.com/MBoustani/GISCube.git GISCube`
+
 9- `python GISCube/manage.py runserver 0.0.0.0:5050`
+
 10- open [localhost:5050](localhost:5050) in browser and enjoy.
 
 ##Requirements:
