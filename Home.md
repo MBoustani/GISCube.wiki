@@ -3,7 +3,7 @@
 
 ##Easy installation (vagrant)
 
-1- Download [vagrant.zip](https://github.com/MBoustani/GISCube/blob/master/vagrant.zip)
+1- Download [vagrant.zip](https://github.com/MBoustani/GISCube/raw/master/vagrant.zip)
 
 ##Requirements:
 * [Numpy](http://www.numpy.org/)
