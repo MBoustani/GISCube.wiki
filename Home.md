@@ -23,6 +23,7 @@
 
 10- open [localhost:5050](localhost:5050) in browser and enjoy.
 
+#Manual installation
 ##Requirements:
 * [Numpy](http://www.numpy.org/)
 * [GDAL](http://www.gdal.org/)
@@ -30,9 +31,7 @@
 * [Django-Dajaxice](http://www.dajaxproject.com/)
 * [netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
 
-
 ##Steps to use GISCube:
-
 * [install git](http://git-scm.com/downloads)
 * install pip or easy_install
 * [install numpy](http://docs.scipy.org/doc/numpy/user/install.html)
