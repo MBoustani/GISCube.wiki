@@ -9,5 +9,9 @@ Visualizing GeoTIFF using 'Data Visualiser' tab
 Visualizing Shapefile using 'Data Visualiser' tab
 ![](https://github.com/MBoustani/GISCube/blob/master/example/3.png)
 
-
+Selecting "Clip GeoTIFF" tool from 'Tools' tab
 ![](https://github.com/MBoustani/GISCube/blob/master/example/4.png)
+
+![](https://github.com/MBoustani/GISCube/blob/master/example/5.png)
+
+![](https://github.com/MBoustani/GISCube/blob/master/example/6.png)
