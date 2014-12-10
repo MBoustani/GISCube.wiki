@@ -45,3 +45,7 @@
 * `cd <project folder>`
 * `python manage.py runserver`
 * open [localhost:8000](localhost:8000) at browser
+
+#Example:
+Here a example of using GISCube capabilities to do GeoSpatial processing.
+[Example](https://github.com/MBoustani/GISCube/wiki/Example)
