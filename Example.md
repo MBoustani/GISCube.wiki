@@ -1,7 +1,6 @@
 In this example, we are going to use "Clip GeoTIIF" tool to clip a GeoTIFF using Shapefile.
 
-*Uploading a San Francisco aerial image (GeoTIFF)
-*Uploading a San Francisco city boundaries (Shapefile)
+Uploading a San Francisco aerial image (GeoTIFF) and city boundaries (Shapefile)
 ![](https://github.com/MBoustani/GISCube/blob/master/example/1.png)
 
 *Visualizing GeoTIFF using 'visualization data' tab
