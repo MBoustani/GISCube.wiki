@@ -1,0 +1,1 @@
+In this example, we are going to use "Clip GeoTIIF" tool to clip a GeoTIFF using Shapefile.
