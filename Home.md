@@ -30,6 +30,7 @@
 * [Django 1.7](https://www.djangoproject.com/)
 * [Django-Dajaxice](http://www.dajaxproject.com/)
 * [netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
+* [Pydap](http://www.pydap.org/)
 
 ##Steps to use GISCube:
 * [install git](http://git-scm.com/downloads)
@@ -40,6 +41,7 @@
 * install django-dajaxice
 * install hdf5
 * [install netCDF4](http://netcdf4-python.googlecode.com/svn/trunk/docs/netCDF4-module.html)
+* [install Pydap](http://www.pydap.org/)
 * `mkdir <project folder>`
 * `git clone https://github.com/MBoustani/GISCube.git <project folder>`
 * `cd <project folder>`
