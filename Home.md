@@ -15,13 +15,11 @@
 
 6- `vagrant ssh`
 
-7- `git clone https://github.com/MBoustani/GISCube.git GISCube`
+7- `cd GISCube`
 
-8- `cd GISCube`
+8- `python manage.py runserver 0.0.0.0:5050`
 
-9- `python manage.py runserver 0.0.0.0:5050`
-
-10- open [localhost:5050](http://localhost:5050) in browser and enjoy.
+9- open [localhost:5050](http://localhost:5050) in browser and enjoy.
 
 #Manual installation
 ##Requirements:
