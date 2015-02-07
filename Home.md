@@ -4,7 +4,7 @@
 #Easy installation (vagrant)
 
 
-1- [Install Vagrant](https://docs.vagrantup.com/v2/installation/)
+1- [Install Vagrant](https://docs.vagrantup.com/v2/installation/) (you need version 1.5 or higher)
 
 2- [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
